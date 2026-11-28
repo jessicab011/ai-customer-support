@@ -13,17 +13,21 @@ Desenvolver um fluxo automatizado capaz de receber mensagens, processar informa�
 - Docker - Ambiente de execução
 - Git e GitHub - Versionamento e documentação
 
-## Funcionalidades Planejadas
+## Documentação
 
-- [ ]Recebimento de mensagens por meio do gatilho do n8n.
-- [ ]Integração com a API do Google Gemini.
-- [ ]Processamento de mensagens com IA.
-- [ ]Geração de respostas automatizadas.
-- [ ]Registro e organização das interações.
+- [Arquitetura do projeto](docs/arquitetura.md)
+
+## Funcionalidades planejadas
+
+- [ ] Recebimento de mensagens por meio do gatilho do n8n.
+- [ ] Integração com a API do Google Gemini.
+- [ ] Processamento de mensagens com IA.
+- [ ] Geração de respostas automatizadas.
+- [ ] Registro e organização das interações.
 
 ## Status do projeto
 
-Em desenvolvimento
+Em desenvolvimento.
 
 ## Objetivo de aprendizado
 
