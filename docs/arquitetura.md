@@ -4,6 +4,8 @@
 
 O AI Customer Support Automation é um projeto de automação inteligente de atendimento que utiliza n8n e inteligência artificial generativa para processar mensagens e gerar respostas automatizadas.
 
+O objetivo é demonstrar a integração entre ferramentas de automação e serviços de IA por meio de um fluxo simples e funcional.
+
 ## 2. Componentes da arquitetura
 
 ### n8n
@@ -18,19 +20,25 @@ Responsável pelo processamento das mensagens utilizando inteligência artificia
 
 Utilizado para configurar e executar o ambiente de desenvolvimento do n8n.
 
+### AI Agent
+
+Componente do n8n responsável por receber o conteúdo da mensagem, utilizar o modelo Gemini e gerar uma resposta de acordo com as instruções definidas.
+
 ## 3. Fluxo de funcionamento planejado
 
-1. O sistema recebe a mensagem por meio de um Webhook.
-2. O n8n recebe e organiza as informações.
-3. A mensagem é encaminhada para a API do Google Gemini.
-4. A inteligência artificial processa o conteúdo e gera uma resposta.
-5. O n8n recebe a resposta e realiza o retorno ao usuário.
+1. O usuário envia uma mensagem por meio do chat do n8n.
+2. O Chat Trigger identifica o recebimento da mensagem e inicia o fluxo.
+3. O AI Agent recebe o conteúdo da solicitação.
+4. A mensagem é processada pelo Google Gemini por meio da API.
+5. O modelo gera uma resposta de acordo com o contexto e as instruções configuradas.
+6. O n8n retorna a resposta ao usuário pelo chat.
 
 ## 4. Segurança 
 
 - Armazenamento de credenciais por meio de mecanismos seguros.
 - Não disponibilizar chaves de API no repositório.
 - Utilização de variáveis de ambiente quando aplicável.
+- Execução do ambiente local com Docker.
 
 ## 5. Evoluções futuras
 
