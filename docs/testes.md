@@ -97,6 +97,10 @@ Os testes demonstraram que o assistente consegue interpretar diferentes solicita
 
 A validação também permitiu identificar e corrigir comportamentos inadequados, tornando as respostas mais transparentes e coerentes com as funcionalidades implementadas.
 
-**Status geral:** Em desenvolvimento.
+**Resultado observado:**
 
-A próxima etapa inclui repetir o teste de atraso na entrega após os ajustes realizados e continuar aprimorando a qualidade das respostas.
+Após o ajuste das instruções do AI Agent, o assistente demonstrou empatia, reconheceu que não possui acesso a sistemas de pedidos ou rastreamento e orientou o usuário a consultar os canais oficiais da empresa.
+
+Também apresentou exemplos de locais onde o cliente poderia encontrar informações sobre sua compra, sem prometer realizar consultas externas.
+
+**Status:** Aprovado após ajuste.
