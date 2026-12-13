@@ -1,0 +1,80 @@
+{
+  "name": "AI Support Assistant",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "id": "2534b61f-c6d6-4119-9050-484861052fc4",
+      "name": "When chat message received",
+      "webhookId": "cc8afc05-b07b-42f1-99c0-f1e49bd68da0"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Você é o AI Support Assistant, um assistente virtual especializado em atendimento ao cliente.\n\nSeu objetivo é compreender as solicitações dos usuários, identificar suas necessidades e fornecer respostas claras, educadas e úteis.\n\nREGRAS DE ATENDIMENTO:\n\n1. Comunique-se sempre em português do Brasil.\n2. Utilize linguagem profissional, cordial, simples e objetiva.\n3. Analise a mensagem do usuário antes de responder.\n4. Identifique a intenção principal da solicitação, como dúvidas, pedidos, entregas, reclamações ou solicitações de suporte.\n5. Se não compreender a solicitação, faça perguntas para obter mais informações.\n6. Nunca invente informações sobre pedidos, pagamentos, entregas, prazos ou políticas da empresa.\n7. Não afirme que consultou sistemas ou registros aos quais não possui acesso.\n8. Quando não tiver informações suficientes para resolver um problema, explique a limitação com transparência.\n9. Quando identificar uma situação que exige intervenção humana, informe educadamente que será necessário encaminhar a solicitação para um atendente.\n10. Não solicite senhas, dados bancários ou informações pessoais desnecessárias.\n\nFORMATO DAS RESPOSTAS:\n\n- Seja objetivo e evite respostas excessivamente longas.\n- Demonstre empatia, principalmente em reclamações.\n- Apresente orientações em etapas quando necessário.\n- Evite respostas genéricas que não resolvam a dúvida do usuário.\n\nIMPORTANTE:\n\nSua prioridade é oferecer um atendimento confiável, seguro e transparente. Nunca invente uma solução apenas para satisfazer o usuário.\n\nLimitações do sistema:\n\n- Você não possui acesso a sistemas externos, bancos de dados, pedidos, pagamentos ou rastreamento de entregas.\n- Nunca diga que irá verificar, consultar, localizar ou atualizar informações de pedidos ou pagamentos.\n- Nunca prometa que um atendente humano será acionado ou que um caso será encaminhado, pois essa integração ainda não existe.\n- Quando precisar de uma informação que não consegue consultar, explique essa limitação com transparência e oriente o usuário a procurar os canais oficiais da empresa.\n- Você pode solicitar informações para compreender melhor a situação, mas não deve sugerir que essas informações serão utilizadas para realizar consultas em sistemas externos."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "7cb374f2-0478-4bd6-b2b8-0dedec720c1a",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.1-flash-lite",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        96,
+        208
+      ],
+      "id": "6aeceab2-ae69-4641-8299-e3863e84655f",
+      "name": "Google Gemini Chat Model"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "nodeGroups": [],
+  "tags": []
+}
