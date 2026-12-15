@@ -39,6 +39,14 @@ Os testes permitiram identificar e ajustar comportamentos do assistente, especia
 
 Consulte os resultados e detalhes em [Testes Funcionais](docs/testes.md).
 
+## Como importar o workflow
+
+1. Baixe o clone do repositório.
+2. Abra o n8n.
+3. Importe o arquivo workflows/ai-customer-support.json
+4. Configure uma credencial própria do Google Gemini API no nó correspondente.
+5. Abra o chat do workflow e realize um teste.
+
 ## Documentação
 
 - [Arquitetura do projeto](docs/arquitetura.md)
@@ -46,7 +54,6 @@ Consulte os resultados e detalhes em [Testes Funcionais](docs/testes.md).
 
 ## Próximas evoluções
 
-- [ ] Revalidar o cenário de atraso na entrega após os ajustes nas instruções.
 - [ ] Aprimorar a formatação e a objetividade das respostas.
 - [ ] Avaliar a integração com sistemas externos por meio de Webhooks.
 - [ ] Avaliar o armazenamento do histórico de conversas.
