@@ -1,0 +1,28 @@
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+credentials.json
+secrets/
+
+# Chaves e certificados privados
+*.pem
+*.key
+
+# Dependências e ambientes locais
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários e logs
+*.log
+.DS_Store
+Thumbs.db
+
+# Configurações locais de editores
+.idea/
+
+# Dados locais do n8n
+.n8n/
