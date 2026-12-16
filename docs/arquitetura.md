@@ -24,7 +24,7 @@ Utilizado para configurar e executar o ambiente de desenvolvimento do n8n.
 
 Componente do n8n responsável por receber o conteúdo da mensagem, utilizar o modelo Gemini e gerar uma resposta de acordo com as instruções definidas.
 
-## 3. Fluxo de funcionamento planejado
+## 3. Fluxo de funcionamento implementado
 
 1. O usuário envia uma mensagem por meio do chat do n8n.
 2. O Chat Trigger identifica o recebimento da mensagem e inicia o fluxo.
@@ -35,10 +35,10 @@ Componente do n8n responsável por receber o conteúdo da mensagem, utilizar o m
 
 ## 4. Segurança 
 
-- Armazenamento de credenciais por meio de mecanismos seguros.
-- Não disponibilizar chaves de API no repositório.
-- Utilização de variáveis de ambiente quando aplicável.
-- Execução do ambiente local com Docker.
+- Credenciais da Google Gemini API configuradas no gerenciador de credenciais do n8n.
+- Não disponibilizar chaves de API ou tokens no repositório.
+- Workflow exportado sem o bloco de credenciais.
+- Revisão dos arquivos antes de disponibilizá-los publicamente.
 
 ## 5. Evoluções futuras
 
@@ -48,4 +48,4 @@ Componente do n8n responsável por receber o conteúdo da mensagem, utilizar o m
 
 ## 6. Status
 
-Arquitetura inicial em planejamento. Os componentes e fluxos poderão ser atualizados conforme a implementação do projeto.
+Arquitetura implementada e validada por meio de testes manuais de atendimento.

@@ -24,13 +24,12 @@ Os testes verificam a compreensão das mensagens, a qualidade das respostas, a c
 
 **Resultado observado:**
 
-O assistente demonstrou empatia, compreendeu a reclamação e solicitou o número do pedido para obter mais informações.
+Após o ajuste das instruções o assistente demonstrou empatia, reconheceu que não possui acesso aos sistemas de pedidos ou rastreamento e orientou o usuário a consultar os canais oficiais de atendimento.
 
 **Observação:**
 
-Na primeira execução, o assistente sugeriu que poderia verificar o rastreamento da entrega. Como o projeto não possui integração com sistemas de pedidos ou rastreamento, esse comportamento motivou um ajuste nas instruções do AI Agent.
-
-**Status:** Necessita de novo teste após o ajuste das instruções.
+Na primeira execução, o assistente sugeriu que poderia verificar o rastreamento da entrega. Como o projeto não possui integração, as instruções do AI Agent foram ajustadas para evtar esse tipo de afirmação.
+**Status:** Aprovado após ajuste
 
 ### Teste 02 — Confirmação de pagamento
 
@@ -93,14 +92,12 @@ Os seguintes ajustes foram realizados:
 
 ## 5. Considerações finais
 
-Os testes demonstraram que o assistente consegue interpretar diferentes solicitações de atendimento, elaborar respostas contextualizadas e orientar os usuários de acordo com suas limitações.
+## 5. Considerações finais
 
-A validação também permitiu identificar e corrigir comportamentos inadequados, tornando as respostas mais transparentes e coerentes com as funcionalidades implementadas.
+Os testes demonstraram que o assistente consegue interpretar diferentes solicitações de atendimento, elaborar respostas contextualizadas e orientar os usuários respeitando as limitações do sistema.
 
-**Resultado observado:**
+Durante a validação, foram identificados comportamentos que exigiram ajustes nas instruções do AI Agent, principalmente para evitar afirmações sobre consultas a sistemas externos.
 
-Após o ajuste das instruções do AI Agent, o assistente demonstrou empatia, reconheceu que não possui acesso a sistemas de pedidos ou rastreamento e orientou o usuário a consultar os canais oficiais da empresa.
+Após os ajustes, os cinco cenários foram testados e aprovados, demonstrando maior transparência e coerência nas respostas geradas.
 
-Também apresentou exemplos de locais onde o cliente poderia encontrar informações sobre sua compra, sem prometer realizar consultas externas.
-
-**Status:** Aprovado após ajuste.
+**Status geral:** Aprovado após ajustes.
